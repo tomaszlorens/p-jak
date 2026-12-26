@@ -25,19 +25,9 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pilot",
-    "category": "Przedmioty",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "lodówka",
     "category": "Przedmioty",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pralka",
-    "category": "Przedmioty",
-    "difficulty": "Średnie"
   },
   {
     "word": "zmywarka",
@@ -100,11 +90,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "poduszka",
-    "category": "Przedmioty",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "kołdra",
     "category": "Przedmioty",
     "difficulty": "Łatwe"
@@ -150,11 +135,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "patelnia",
-    "category": "Przedmioty",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "czajnik",
     "category": "Przedmioty",
     "difficulty": "Średnie"
@@ -175,19 +155,9 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "plecak",
-    "category": "Przedmioty",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "walizka",
     "category": "Przedmioty",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "portfel",
-    "category": "Przedmioty",
-    "difficulty": "Średnie"
   },
   {
     "word": "zegarek",
@@ -198,11 +168,6 @@
     "word": "okulary",
     "category": "Przedmioty",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "parasol",
-    "category": "Przedmioty",
-    "difficulty": "Średnie"
   },
   {
     "word": "klucz",
@@ -248,11 +213,6 @@
     "word": "aparat",
     "category": "Przedmioty",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "pies",
-    "category": "Zwierzęta",
-    "difficulty": "Łatwe"
   },
   {
     "word": "kot",
@@ -460,11 +420,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "panda",
-    "category": "Zwierzęta",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "wielbłąd",
     "category": "Zwierzęta",
     "difficulty": "Średnie"
@@ -513,11 +468,6 @@
     "word": "banan",
     "category": "Jedzenie",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "pomarańcza",
-    "category": "Jedzenie",
-    "difficulty": "Łatwe"
   },
   {
     "word": "mandarynka",
@@ -570,11 +520,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "porzeczka",
-    "category": "Jedzenie",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "wiśnia",
     "category": "Jedzenie",
     "difficulty": "Łatwe"
@@ -620,29 +565,14 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "pomidor",
-    "category": "Jedzenie",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "ogórek",
     "category": "Jedzenie",
     "difficulty": "Średnie"
   },
   {
-    "word": "papryka",
-    "category": "Jedzenie",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "marchewka",
     "category": "Jedzenie",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pietruszka",
-    "category": "Jedzenie",
-    "difficulty": "Średnie"
   },
   {
     "word": "seler",
@@ -755,11 +685,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "przedszkole",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "uczelnia",
     "category": "Miejsca",
     "difficulty": "Trudne"
@@ -815,11 +740,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "piekarnia",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "cukiernia",
     "category": "Miejsca",
     "difficulty": "Trudne"
@@ -845,11 +765,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "przychodnia",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "komisariat",
     "category": "Miejsca",
     "difficulty": "Trudne"
@@ -868,16 +783,6 @@
     "word": "dworzec",
     "category": "Miejsca",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "przystanek",
-    "category": "Miejsca",
-    "difficulty": "Łatwe"
-  },
-  {
-    "word": "parking",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
   },
   {
     "word": "garaż",
@@ -920,11 +825,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "plaża",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "góry",
     "category": "Miejsca",
     "difficulty": "Trudne"
@@ -933,11 +833,6 @@
     "word": "las",
     "category": "Miejsca",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "park",
-    "category": "Miejsca",
-    "difficulty": "Średnie"
   },
   {
     "word": "ogród",
@@ -970,11 +865,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pustynia",
-    "category": "Miejsca",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "wyspa",
     "category": "Miejsca",
     "difficulty": "Łatwe"
@@ -985,11 +875,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pałac",
-    "category": "Miejsca",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "kościół",
     "category": "Miejsca",
     "difficulty": "Średnie"
@@ -998,11 +883,6 @@
     "word": "lekarz",
     "category": "Zawody",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pielęgniarka",
-    "category": "Zawody",
-    "difficulty": "Średnie"
   },
   {
     "word": "dentysta",
@@ -1020,19 +900,9 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "profesor",
-    "category": "Zawody",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "student",
     "category": "Zawody",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "policjant",
-    "category": "Zawody",
-    "difficulty": "Średnie"
   },
   {
     "word": "strażak",
@@ -1105,11 +975,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "piekarz",
-    "category": "Zawody",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "cukiernik",
     "category": "Zawody",
     "difficulty": "Łatwe"
@@ -1128,11 +993,6 @@
     "word": "weterynarz",
     "category": "Zawody",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "prawnik",
-    "category": "Zawody",
-    "difficulty": "Średnie"
   },
   {
     "word": "sędzia",
@@ -1160,11 +1020,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "programista",
-    "category": "Zawody",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "grafik",
     "category": "Zawody",
     "difficulty": "Trudne"
@@ -1190,11 +1045,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "piosenkarz",
-    "category": "Zawody",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "tancerz",
     "category": "Zawody",
     "difficulty": "Trudne"
@@ -1215,16 +1065,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "prezenter",
-    "category": "Zawody",
-    "difficulty": "Łatwe"
-  },
-  {
-    "word": "pisarz",
-    "category": "Zawody",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "bibliotekarz",
     "category": "Zawody",
     "difficulty": "Trudne"
@@ -1240,11 +1080,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "piłka nożna",
-    "category": "Sport",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "koszykówka",
     "category": "Sport",
     "difficulty": "Średnie"
@@ -1253,11 +1088,6 @@
     "word": "siatkówka",
     "category": "Sport",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "piłka ręczna",
-    "category": "Sport",
-    "difficulty": "Łatwe"
   },
   {
     "word": "tenis",
@@ -1323,11 +1153,6 @@
     "word": "szermierka",
     "category": "Sport",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "pływanie",
-    "category": "Sport",
-    "difficulty": "Trudne"
   },
   {
     "word": "skoki do wody",
@@ -1450,11 +1275,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "podnoszenie ciężarów",
-    "category": "Sport",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "trójbój",
     "category": "Sport",
     "difficulty": "Średnie"
@@ -1478,11 +1298,6 @@
     "word": "dart",
     "category": "Sport",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "parkour",
-    "category": "Sport",
-    "difficulty": "Łatwe"
   },
   {
     "word": "internet",
@@ -1575,16 +1390,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "procesor",
-    "category": "Technologia",
-    "difficulty": "Łatwe"
-  },
-  {
-    "word": "pamięć RAM",
-    "category": "Technologia",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "dysk twardy",
     "category": "Technologia",
     "difficulty": "Trudne"
@@ -1675,11 +1480,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pendrive",
-    "category": "Technologia",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "kryptowaluta",
     "category": "Technologia",
     "difficulty": "Łatwe"
@@ -1728,11 +1528,6 @@
     "word": "dron dostawczy",
     "category": "Technologia",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "panel słoneczny",
-    "category": "Technologia",
-    "difficulty": "Średnie"
   },
   {
     "word": "Harry Potter",
@@ -1815,16 +1610,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "Pokémon",
-    "category": "Popkultura",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "Pac-Man",
-    "category": "Popkultura",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "James Bond",
     "category": "Popkultura",
     "difficulty": "Łatwe"
@@ -1838,11 +1623,6 @@
     "word": "Sherlock Holmes",
     "category": "Popkultura",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "Pinokio",
-    "category": "Popkultura",
-    "difficulty": "Łatwe"
   },
   {
     "word": "Kopciuszek",
@@ -1895,11 +1675,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "Pan Tadeusz",
-    "category": "Popkultura",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "Lalka",
     "category": "Popkultura",
     "difficulty": "Łatwe"
@@ -1950,11 +1725,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "Piraci z Karaibów",
-    "category": "Popkultura",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "Mission Impossible",
     "category": "Popkultura",
     "difficulty": "Łatwe"
@@ -1990,19 +1760,9 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "pogrzeb",
-    "category": "Codzienność",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "randka",
     "category": "Codzienność",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "przeprowadzka",
-    "category": "Codzienność",
-    "difficulty": "Trudne"
   },
   {
     "word": "remont",
@@ -2025,34 +1785,14 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "prasowanie",
-    "category": "Codzienność",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "pranie",
-    "category": "Codzienność",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "odkurzanie",
     "category": "Codzienność",
     "difficulty": "Łatwe"
   },
   {
-    "word": "podlewanie",
-    "category": "Codzienność",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "spacer",
     "category": "Codzienność",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "podróż",
-    "category": "Codzienność",
-    "difficulty": "Łatwe"
   },
   {
     "word": "korki",
@@ -2120,11 +1860,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "piknik",
-    "category": "Codzienność",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "grill",
     "category": "Codzienność",
     "difficulty": "Łatwe"
@@ -2155,11 +1890,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "przeziębienie",
-    "category": "Codzienność",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "rachunek",
     "category": "Codzienność",
     "difficulty": "Łatwe"
@@ -2168,11 +1898,6 @@
     "word": "faktura",
     "category": "Codzienność",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "prezent",
-    "category": "Codzienność",
-    "difficulty": "Trudne"
   },
   {
     "word": "niespodzianka",
@@ -2190,19 +1915,9 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "przelew",
-    "category": "Codzienność",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "bankomat",
     "category": "Codzienność",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "paczka",
-    "category": "Codzienność",
-    "difficulty": "Trudne"
   },
   {
     "word": "kurier",
@@ -2218,11 +1933,6 @@
     "word": "miłość",
     "category": "Pojęcia",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "przyjaźń",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
   },
   {
     "word": "zazdrość",
@@ -2265,16 +1975,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "pech",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "przypadek",
-    "category": "Pojęcia",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "marzenie",
     "category": "Pojęcia",
     "difficulty": "Łatwe"
@@ -2295,11 +1995,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "prawda",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "kłamstwo",
     "category": "Pojęcia",
     "difficulty": "Trudne"
@@ -2315,16 +2010,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "przyszłość",
-    "category": "Pojęcia",
-    "difficulty": "Trudne"
-  },
-  {
-    "word": "przeszłość",
-    "category": "Pojęcia",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "teraźniejszość",
     "category": "Pojęcia",
     "difficulty": "Średnie"
@@ -2333,11 +2018,6 @@
     "word": "czas",
     "category": "Pojęcia",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "przestrzeń",
-    "category": "Pojęcia",
-    "difficulty": "Łatwe"
   },
   {
     "word": "grawitacja",
@@ -2358,11 +2038,6 @@
     "word": "temperatura",
     "category": "Pojęcia",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "prędkość",
-    "category": "Pojęcia",
-    "difficulty": "Trudne"
   },
   {
     "word": "odległość",
@@ -2390,19 +2065,9 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "porządek",
-    "category": "Pojęcia",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "demokracja",
     "category": "Pojęcia",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "polityka",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
   },
   {
     "word": "ekonomia",
@@ -2413,11 +2078,6 @@
     "word": "inflacja",
     "category": "Pojęcia",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "podatki",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
   },
   {
     "word": "kredyt",
@@ -2443,11 +2103,6 @@
     "word": "sukces",
     "category": "Pojęcia",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "porażka",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
   },
   {
     "word": "konkurencja",
@@ -2490,11 +2145,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "piorun",
-    "category": "Przyroda",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "grzmot",
     "category": "Przyroda",
     "difficulty": "Łatwe"
@@ -2528,11 +2178,6 @@
     "word": "lawina",
     "category": "Przyroda",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "powódź",
-    "category": "Przyroda",
-    "difficulty": "Średnie"
   },
   {
     "word": "susza",
@@ -2615,11 +2260,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "półwysep",
-    "category": "Przyroda",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "archipelag",
     "category": "Przyroda",
     "difficulty": "Średnie"
@@ -2680,11 +2320,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "puszcza",
-    "category": "Przyroda",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "tajga",
     "category": "Przyroda",
     "difficulty": "Łatwe"
@@ -2705,16 +2340,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "polana",
-    "category": "Przyroda",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "polana leśna",
-    "category": "Przyroda",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "wydma",
     "category": "Przyroda",
     "difficulty": "Łatwe"
@@ -2728,11 +2353,6 @@
     "word": "koralowiec",
     "category": "Przyroda",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "plankton",
-    "category": "Przyroda",
-    "difficulty": "Łatwe"
   },
   {
     "word": "kometa",
@@ -2758,11 +2378,6 @@
     "word": "mgławica",
     "category": "Przyroda",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "planeta",
-    "category": "Przyroda",
-    "difficulty": "Łatwe"
   },
   {
     "word": "księżyc",
@@ -2850,19 +2465,9 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "palma",
-    "category": "Rośliny",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "bambus",
     "category": "Rośliny",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "paproć",
-    "category": "Rośliny",
-    "difficulty": "Średnie"
   },
   {
     "word": "mech",
@@ -2935,19 +2540,9 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "piwonia",
-    "category": "Rośliny",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "hortensja",
     "category": "Rośliny",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "pelargonia",
-    "category": "Rośliny",
-    "difficulty": "Łatwe"
   },
   {
     "word": "monstera",
@@ -3000,11 +2595,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pokrzywa",
-    "category": "Rośliny",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "mniszek lekarski",
     "category": "Rośliny",
     "difficulty": "Łatwe"
@@ -3033,11 +2623,6 @@
     "word": "grzyb",
     "category": "Rośliny",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "pieczarka",
-    "category": "Rośliny",
-    "difficulty": "Łatwe"
   },
   {
     "word": "borowik",
@@ -3070,11 +2655,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "półka",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "biurko",
     "category": "Dom i wyposażenie",
     "difficulty": "Średnie"
@@ -3093,11 +2673,6 @@
     "word": "materac",
     "category": "Dom i wyposażenie",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "prześcieradło",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Trudne"
   },
   {
     "word": "zasłona",
@@ -3165,16 +2740,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "piła",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "poziomica",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "miarka",
     "category": "Dom i wyposażenie",
     "difficulty": "Łatwe"
@@ -3213,11 +2778,6 @@
     "word": "spinacz",
     "category": "Dom i wyposażenie",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "pinezka",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Trudne"
   },
   {
     "word": "koperta",
@@ -3290,11 +2850,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "przedłużacz",
-    "category": "Dom i wyposażenie",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "bezpiecznik",
     "category": "Dom i wyposażenie",
     "difficulty": "Łatwe"
@@ -3333,11 +2888,6 @@
     "word": "bluzka",
     "category": "Ubrania i dodatki",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "podkoszulek",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Trudne"
   },
   {
     "word": "sweter",
@@ -3390,11 +2940,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "płaszcz",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "kurtka",
     "category": "Ubrania i dodatki",
     "difficulty": "Trudne"
@@ -3403,16 +2948,6 @@
     "word": "kamizelka",
     "category": "Ubrania i dodatki",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "peleryna",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "piżama",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Trudne"
   },
   {
     "word": "szlafrok",
@@ -3475,11 +3010,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "pasek",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "szelki",
     "category": "Ubrania i dodatki",
     "difficulty": "Średnie"
@@ -3530,11 +3060,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "plecak szkolny",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "torebka",
     "category": "Ubrania i dodatki",
     "difficulty": "Łatwe"
@@ -3550,11 +3075,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "portmonetka",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "broszka",
     "category": "Ubrania i dodatki",
     "difficulty": "Średnie"
@@ -3568,11 +3088,6 @@
     "word": "bransoletka",
     "category": "Ubrania i dodatki",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pierścionek",
-    "category": "Ubrania i dodatki",
-    "difficulty": "Średnie"
   },
   {
     "word": "kolczyki",
@@ -3725,11 +3240,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pociąg ekspresowy",
-    "category": "Pojazdy i podróże",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "metro",
     "category": "Pojazdy i podróże",
     "difficulty": "Łatwe"
@@ -3743,11 +3253,6 @@
     "word": "tramwaj wodny",
     "category": "Pojazdy i podróże",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "prom",
-    "category": "Pojazdy i podróże",
-    "difficulty": "Łatwe"
   },
   {
     "word": "jacht",
@@ -3825,11 +3330,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "paralotnia",
-    "category": "Pojazdy i podróże",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "spadochron",
     "category": "Pojazdy i podróże",
     "difficulty": "Trudne"
@@ -3838,16 +3338,6 @@
     "word": "bagażnik",
     "category": "Pojazdy i podróże",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "peron",
-    "category": "Pojazdy i podróże",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "paszport",
-    "category": "Pojazdy i podróże",
-    "difficulty": "Trudne"
   },
   {
     "word": "bilet",
@@ -3868,11 +3358,6 @@
     "word": "fortepian",
     "category": "Muzyka i sztuka",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pianino",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Średnie"
   },
   {
     "word": "keyboard",
@@ -3935,11 +3420,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "puzon",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "tuba",
     "category": "Muzyka i sztuka",
     "difficulty": "Łatwe"
@@ -3953,11 +3433,6 @@
     "word": "harmonijka",
     "category": "Muzyka i sztuka",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "perkusja",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Łatwe"
   },
   {
     "word": "bęben",
@@ -3990,19 +3465,9 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "pałeczki perkusyjne",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "nuty",
     "category": "Muzyka i sztuka",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "partytura",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Łatwe"
   },
   {
     "word": "metronom",
@@ -4023,11 +3488,6 @@
     "word": "gramofon",
     "category": "Muzyka i sztuka",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "płyta winylowa",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Trudne"
   },
   {
     "word": "kaseta magnetofonowa",
@@ -4060,11 +3520,6 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "pantomima",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "mural",
     "category": "Muzyka i sztuka",
     "difficulty": "Trudne"
@@ -4093,16 +3548,6 @@
     "word": "sztaluga",
     "category": "Muzyka i sztuka",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "płótno",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Trudne"
-  },
-  {
-    "word": "paleta malarska",
-    "category": "Muzyka i sztuka",
-    "difficulty": "Łatwe"
   },
   {
     "word": "akwarela",
@@ -4150,19 +3595,9 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "proton",
-    "category": "Nauka i kosmos",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "neutron",
     "category": "Nauka i kosmos",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "pierwiastek",
-    "category": "Nauka i kosmos",
-    "difficulty": "Trudne"
   },
   {
     "word": "układ okresowy",
@@ -4173,11 +3608,6 @@
     "word": "reakcja chemiczna",
     "category": "Nauka i kosmos",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "probówka",
-    "category": "Nauka i kosmos",
-    "difficulty": "Trudne"
   },
   {
     "word": "kolba",
@@ -4280,11 +3710,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "płuca",
-    "category": "Nauka i kosmos",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "wątroba",
     "category": "Nauka i kosmos",
     "difficulty": "Łatwe"
@@ -4358,11 +3783,6 @@
     "word": "ultrasonograf",
     "category": "Nauka i kosmos",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "planeta karłowata",
-    "category": "Nauka i kosmos",
-    "difficulty": "Średnie"
   },
   {
     "word": "Mars",
@@ -4500,11 +3920,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "port morski",
-    "category": "Miejsca i budowle",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "marina",
     "category": "Miejsca i budowle",
     "difficulty": "Trudne"
@@ -4585,16 +4000,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "parlament",
-    "category": "Miejsca i budowle",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "pałac prezydencki",
-    "category": "Miejsca i budowle",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "klasztor",
     "category": "Miejsca i budowle",
     "difficulty": "Łatwe"
@@ -4630,11 +4035,6 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "pomnik",
-    "category": "Miejsca i budowle",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "fontanna",
     "category": "Miejsca i budowle",
     "difficulty": "Trudne"
@@ -4650,11 +4050,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "promenada",
-    "category": "Miejsca i budowle",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "targowisko",
     "category": "Miejsca i budowle",
     "difficulty": "Łatwe"
@@ -4668,11 +4063,6 @@
     "word": "szczotka",
     "category": "Codzienne przedmioty",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pasta do zębów",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Średnie"
   },
   {
     "word": "mydło",
@@ -4693,11 +4083,6 @@
     "word": "dezodorant",
     "category": "Codzienne przedmioty",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "perfumy",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Łatwe"
   },
   {
     "word": "krem",
@@ -4725,29 +4110,14 @@
     "difficulty": "Trudne"
   },
   {
-    "word": "patyczek kosmetyczny",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "chusteczka",
     "category": "Codzienne przedmioty",
     "difficulty": "Średnie"
   },
   {
-    "word": "papier toaletowy",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "szczotka do włosów",
     "category": "Codzienne przedmioty",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "pilnik",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Trudne"
   },
   {
     "word": "obcinacz do paznokci",
@@ -4778,11 +4148,6 @@
     "word": "dowód osobisty",
     "category": "Codzienne przedmioty",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "prawo jazdy",
-    "category": "Codzienne przedmioty",
-    "difficulty": "Średnie"
   },
   {
     "word": "kluczyk samochodowy",
@@ -4925,19 +4290,9 @@
     "difficulty": "Łatwe"
   },
   {
-    "word": "puzzle",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "układanka",
     "category": "Zabawa i rekreacja",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "pluszak",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Średnie"
   },
   {
     "word": "miś",
@@ -4963,11 +4318,6 @@
     "word": "domek dla lalek",
     "category": "Zabawa i rekreacja",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "piłka plażowa",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Średnie"
   },
   {
     "word": "frisbee",
@@ -5015,11 +4365,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "pionek",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Trudne"
-  },
-  {
     "word": "kostka do gry",
     "category": "Zabawa i rekreacja",
     "difficulty": "Łatwe"
@@ -5033,11 +4378,6 @@
     "word": "żeton",
     "category": "Zabawa i rekreacja",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "planszówka",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Łatwe"
   },
   {
     "word": "bierki",
@@ -5068,11 +4408,6 @@
     "word": "gra komputerowa",
     "category": "Zabawa i rekreacja",
     "difficulty": "Łatwe"
-  },
-  {
-    "word": "pad",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Średnie"
   },
   {
     "word": "kierownica do gier",
@@ -5123,16 +4458,6 @@
     "word": "kołowrotek",
     "category": "Zabawa i rekreacja",
     "difficulty": "Trudne"
-  },
-  {
-    "word": "przynęta",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Łatwe"
-  },
-  {
-    "word": "plecak turystyczny",
-    "category": "Zabawa i rekreacja",
-    "difficulty": "Średnie"
   },
   {
     "word": "menażka",
