@@ -14,7 +14,7 @@ Polska gra imprezowa instalowana z Safari na iPhone. Wersja statyczna, bez backe
 Otwórz adres w Safari → Udostępnij → Dodaj do ekranu początkowego.
 
 ## Dane
-Domyślna talia: `words.json` (1034 hasła). Zmiany użytkownika są przechowywane w localStorage na danym urządzeniu. PWA buforuje pliki do pracy offline po pierwszym uruchomieniu online.
+Domyślna talia: `words.json` (903 hasła, żadne nie zaczyna się na P). Zmiany użytkownika są przechowywane w localStorage na danym urządzeniu. PWA buforuje pliki do pracy offline po pierwszym uruchomieniu online.
 
 ## Uwaga
 To statyczna PWA. Nie ma synchronizacji danych między urządzeniami. Dźwięki i wznowienie rozgrywki po zamknięciu aplikacji nie są częścią tej wersji.
